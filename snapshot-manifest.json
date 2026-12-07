@@ -1,9 +1,9 @@
 {
-  "revision": "review-20261208-v1",
+  "revision": "review-20261208-naming-v1",
   "files": [
     {
       "path": "app.js",
-      "sha256": "06a9d3901616f292c1c91bf68b43b5e8ee1f1e67186928b6c73d3f9d6122234b"
+      "sha256": "999e8ac90053868248e072749a2ff44e8ceb9dc4be48d0680b21bc355f1bd766"
     },
     {
       "path": "assets/Ch05.pdf",
@@ -55,7 +55,7 @@
     },
     {
       "path": "bank.js",
-      "sha256": "e10b35d7ccb38ea3200081ab1f97d960cdc342c2a8438c7ef6147e3d7bfc135e"
+      "sha256": "806a27b35d9b091ceb3181fe6d0b3b37618e3dbe112ccd8fe7e51311b555f976"
     },
     {
       "path": "icon.svg",
@@ -63,11 +63,11 @@
     },
     {
       "path": "index.html",
-      "sha256": "9f9bfc28fb20a33a5d2e0852f6cbb86d31e81b3d975d002be424dda795ba834e"
+      "sha256": "50dc677e33d94776615cf455927439cea6ed088cf87035c5c7c68ee420e57609"
     },
     {
       "path": "scope.html",
-      "sha256": "2a0a54ae5cf46dcf2119fe85486cc30ba5f8b0aa7cbd19aadac2108f3ed494a1"
+      "sha256": "0aff28e49a9ed1f3260ebfcccfac3d0ce0fa83d165a298aaa42fd67f3e2141cd"
     },
     {
       "path": "styles.css",

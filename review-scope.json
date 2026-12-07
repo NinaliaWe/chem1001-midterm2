@@ -1,6 +1,10 @@
 {
-  "revision": "review-20261208-v1",
+  "revision": "review-20261208-naming-v1",
   "source": "midterm II review.pptx",
+  "additionalScope": [
+    "用户补充确认：有机命名"
+  ],
+  "namingPracticeQuestions": 23,
   "slides": [
     {
       "slide": 1,
@@ -51,7 +55,7 @@
       "slide": 5,
       "chapter": 9,
       "topics": [
-        "亲核试剂的名称与识别",
+        "试剂与有机官能团命名",
         "SN2：动力学、构型与产物",
         "SN1/E1：条件、中间体与产物",
         "E2：主要路径、构象与产物"
@@ -77,8 +81,8 @@
     "9": 4,
     "10": 5
   },
-  "activeQuestions": 269,
-  "archivedQuestions": 71,
+  "activeQuestions": 272,
+  "archivedQuestions": 68,
   "newQuestions": 56,
   "slots": [
     {
@@ -353,20 +357,15 @@
       "label": "烃命名与结构表达",
       "reviewSlide": 4,
       "candidates": [
-        "N26-C8-01",
-        "N26-C8-07",
-        "N26-C8-13",
-        "N26-W8-07",
-        "N26-W8-10",
-        "N26-C8-02",
-        "N26-C8-14",
-        "N26-W8-01",
-        "N26-W8-05",
+        "N26-O8-01",
         "N26-W8-11",
+        "N26-W8-07",
+        "N26-C8-13",
+        "N26-W8-10",
+        "N26-W8-05",
         "N26-C8-05",
         "N26-W8-08",
-        "N26-C8-06",
-        "N26-O8-01"
+        "N26-C8-06"
       ]
     },
     {
@@ -450,7 +449,7 @@
       "ch": 9,
       "group": 1,
       "key": "9-1",
-      "label": "亲核试剂的名称与识别",
+      "label": "试剂与有机官能团命名",
       "reviewSlide": 5,
       "candidates": [
         "R26-9-01",
@@ -459,12 +458,15 @@
         "N26-C9-19",
         "N26-S12-01",
         "N26-S12-02",
+        "N26-W9-02",
         "N26-W9-08",
         "N26-S12-03",
         "N26-W9-07",
+        "N26-C9-03",
         "N26-C9-21",
         "N26-W9-09",
         "N26-C9-22",
+        "N26-O9-01",
         "N26-S12-10"
       ]
     },

@@ -26,6 +26,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -56,6 +57,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -86,6 +88,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -116,6 +119,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -146,6 +150,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -176,6 +181,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -206,6 +212,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -236,6 +243,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -266,6 +274,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -296,6 +305,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -326,6 +336,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -356,6 +367,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -386,6 +398,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -416,6 +429,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -446,6 +460,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -476,6 +491,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -506,6 +522,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -536,6 +553,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -565,7 +583,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "electro",
     "examPriority": 0,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C5-20",
@@ -593,7 +612,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "electro",
     "examPriority": 2,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C5-21",
@@ -621,7 +641,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "electro",
     "examPriority": 4,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C5-22",
@@ -649,7 +670,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "electro",
     "examPriority": 6,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C5-23",
@@ -677,7 +699,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "electro",
     "examPriority": 8,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C5-24",
@@ -705,7 +728,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "electro",
     "examPriority": 10,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C6-01",
@@ -734,6 +758,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -764,6 +789,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -794,6 +820,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -824,6 +851,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -854,6 +882,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -884,6 +913,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -914,6 +944,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -944,6 +975,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -974,6 +1006,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -1004,6 +1037,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -1034,6 +1068,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -1064,6 +1099,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -1094,6 +1130,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -1124,6 +1161,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -1154,6 +1192,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -1184,6 +1223,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -1212,7 +1252,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch06.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 8,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C6-18",
@@ -1239,7 +1280,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch06.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 10,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C6-19",
@@ -1266,7 +1308,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch06.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 0,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C6-20",
@@ -1295,6 +1338,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -1323,7 +1367,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch06.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 4,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C6-22",
@@ -1350,7 +1395,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch06.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 6,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C6-23",
@@ -1377,7 +1423,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch06.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 8,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C6-24",
@@ -1404,7 +1451,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch06.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 10,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C7-01",
@@ -1433,6 +1481,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1463,6 +1512,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1493,6 +1543,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1523,6 +1574,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1553,6 +1605,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1583,6 +1636,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1613,6 +1667,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1643,6 +1698,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1673,6 +1729,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1703,6 +1760,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1733,6 +1791,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1763,6 +1822,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -1794,6 +1854,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -1824,6 +1885,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -1854,6 +1916,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -1884,6 +1947,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -1914,6 +1978,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -1944,6 +2009,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -1974,6 +2040,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2004,6 +2071,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2034,6 +2102,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2064,6 +2133,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2094,6 +2164,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2124,6 +2195,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2154,6 +2226,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2184,6 +2257,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2214,6 +2288,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2244,6 +2319,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2274,6 +2350,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -2304,6 +2381,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -2334,6 +2412,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2364,6 +2443,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2394,6 +2474,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2424,6 +2505,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2454,6 +2536,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2484,6 +2567,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2514,6 +2598,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -2544,6 +2629,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2573,6 +2659,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -2603,6 +2690,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -2633,6 +2721,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -2661,7 +2750,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch08.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 10,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C8-19",
@@ -2689,7 +2779,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "mechanism",
     "examPriority": 0,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C8-20",
@@ -2717,7 +2808,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "mechanism",
     "examPriority": 2,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C8-21",
@@ -2746,6 +2838,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -2777,6 +2870,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2807,6 +2901,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2837,6 +2932,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -2865,7 +2961,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "naming",
     "examPriority": 0,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C9-02",
@@ -2893,7 +2990,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "naming",
     "examPriority": 2,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C9-03",
@@ -2919,9 +3017,12 @@ window.QUESTION_BANK = [
     "sourceLabel": "课程考点原创 · Ch09讲义 PDF 第7页（非往年原题）",
     "sourceFile": "Ch09.pdf",
     "syllabus": "midterm2-2026",
-    "focusGroup": "naming",
+    "focusGroup": "mechanism",
     "examPriority": 4,
-    "inScope": false
+    "inScope": true,
+    "reviewSlide": 5,
+    "namingPractice": true,
+    "extension": false
   },
   {
     "id": "N26-C9-04",
@@ -2948,7 +3049,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch09.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 6,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C9-05",
@@ -2975,7 +3077,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch09.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 8,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C9-06",
@@ -3002,7 +3105,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch09.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 10,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C9-07",
@@ -3032,6 +3136,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3062,6 +3167,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3092,6 +3198,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3122,6 +3229,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3152,6 +3260,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3182,6 +3291,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3212,6 +3322,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3242,6 +3353,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3272,6 +3384,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3301,6 +3414,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -3329,7 +3443,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch09.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 8,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C9-18",
@@ -3356,7 +3471,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch09.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 10,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C9-19",
@@ -3385,6 +3501,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -3413,7 +3530,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch09.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 2,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C9-21",
@@ -3442,6 +3560,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -3472,6 +3591,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -3500,7 +3620,8 @@ window.QUESTION_BANK = [
     "sourceFile": "Ch09.pdf",
     "syllabus": "midterm2-2026",
     "examPriority": 8,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C9-24",
@@ -3529,6 +3650,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -3560,6 +3682,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3590,6 +3713,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -3620,6 +3744,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3650,6 +3775,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3680,6 +3806,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3708,7 +3835,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "carbonyl",
     "examPriority": 10,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C10-07",
@@ -3738,6 +3866,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3768,6 +3897,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3798,6 +3928,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3828,6 +3959,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3858,6 +3990,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3888,6 +4021,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3918,6 +4052,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -3948,6 +4083,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -3976,7 +4112,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "focusGroup": "carbonyl",
     "examPriority": 4,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-C10-16",
@@ -4006,6 +4143,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4036,6 +4174,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -4066,6 +4205,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4096,6 +4236,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4126,6 +4267,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4156,6 +4298,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4186,6 +4329,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4216,6 +4360,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4246,6 +4391,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4274,7 +4420,8 @@ window.QUESTION_BANK = [
     "focusGroup": "stereo",
     "examSlot": "11-2",
     "examPriority": 9,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S11-02",
@@ -4304,6 +4451,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4334,6 +4482,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4364,6 +4513,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4392,7 +4542,8 @@ window.QUESTION_BANK = [
     "focusGroup": "stereo",
     "examSlot": "11-1",
     "examPriority": 1,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S11-06",
@@ -4420,7 +4571,8 @@ window.QUESTION_BANK = [
     "focusGroup": "stereo",
     "examSlot": "11-1",
     "examPriority": 2,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S11-07",
@@ -4448,7 +4600,8 @@ window.QUESTION_BANK = [
     "focusGroup": "stereo",
     "examSlot": "11-1",
     "examPriority": 3,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S11-08",
@@ -4476,7 +4629,8 @@ window.QUESTION_BANK = [
     "focusGroup": "stereo",
     "examSlot": "11-1",
     "examPriority": 4,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S11-09",
@@ -4504,7 +4658,8 @@ window.QUESTION_BANK = [
     "focusGroup": "stereo",
     "examSlot": "11-1",
     "examPriority": 5,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S11-10",
@@ -4534,6 +4689,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4564,6 +4720,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4594,6 +4751,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4624,6 +4782,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4654,6 +4813,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4684,6 +4844,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4714,6 +4875,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4742,7 +4904,8 @@ window.QUESTION_BANK = [
     "focusGroup": "stereo",
     "examSlot": "11-1",
     "examPriority": 6,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S11-18",
@@ -4772,6 +4935,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4802,6 +4966,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4832,6 +4997,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4862,6 +5028,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4892,6 +5059,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4922,6 +5090,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4952,6 +5121,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -4982,6 +5152,7 @@ window.QUESTION_BANK = [
     "examPriority": 6,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5012,6 +5183,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5042,6 +5214,7 @@ window.QUESTION_BANK = [
     "examPriority": 8,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5072,6 +5245,7 @@ window.QUESTION_BANK = [
     "examPriority": 9,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5102,6 +5276,7 @@ window.QUESTION_BANK = [
     "examPriority": 10,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5132,6 +5307,7 @@ window.QUESTION_BANK = [
     "examPriority": 11,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5162,6 +5338,7 @@ window.QUESTION_BANK = [
     "examPriority": 0,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5192,6 +5369,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5222,6 +5400,7 @@ window.QUESTION_BANK = [
     "examPriority": 2,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5252,6 +5431,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5282,6 +5462,7 @@ window.QUESTION_BANK = [
     "examPriority": 4,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5312,6 +5493,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -5340,7 +5522,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 13,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-02",
@@ -5368,7 +5551,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 12,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-03",
@@ -5396,7 +5580,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 11,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-04",
@@ -5424,7 +5609,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 8,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-05",
@@ -5452,7 +5638,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 9,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-06",
@@ -5480,7 +5667,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 10,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-07",
@@ -5508,7 +5696,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 0,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-08",
@@ -5536,7 +5725,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 3,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-09",
@@ -5564,7 +5754,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 1,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-10",
@@ -5592,7 +5783,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 4,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-11",
@@ -5620,7 +5812,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 5,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-12",
@@ -5648,7 +5841,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 6,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-13",
@@ -5676,7 +5870,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 7,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-14",
@@ -5704,7 +5899,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-1",
     "examPriority": 2,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-15",
@@ -5732,7 +5928,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-2",
     "examPriority": 0,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-16",
@@ -5760,7 +5957,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-2",
     "examPriority": 3,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-17",
@@ -5788,7 +5986,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-2",
     "examPriority": 1,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-S13-18",
@@ -5816,7 +6015,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "13-2",
     "examPriority": 2,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-O5-01",
@@ -5846,6 +6046,7 @@ window.QUESTION_BANK = [
     "examPriority": 9,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -5877,6 +6078,7 @@ window.QUESTION_BANK = [
     "examPriority": 9,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -5907,7 +6109,8 @@ window.QUESTION_BANK = [
     "focusGroup": "electro",
     "examSlot": "5-4",
     "examPriority": 1,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-O6-01",
@@ -5937,6 +6140,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -5968,6 +6172,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -5999,6 +6204,7 @@ window.QUESTION_BANK = [
     "examPriority": 9,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -6030,6 +6236,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -6062,6 +6269,7 @@ window.QUESTION_BANK = [
     "examPriority": 9,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -6093,6 +6301,7 @@ window.QUESTION_BANK = [
     "examPriority": 11,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -6124,6 +6333,7 @@ window.QUESTION_BANK = [
     "examPriority": 11,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -6154,6 +6364,7 @@ window.QUESTION_BANK = [
     "examPriority": 9,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -6186,6 +6397,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -6212,10 +6424,13 @@ window.QUESTION_BANK = [
     "sourceUrl": "https://openstax.org/books/organic-chemistry/pages/17-additional-problems",
     "sourceFile": "Ch09.pdf",
     "syllabus": "midterm2-2026",
-    "focusGroup": "naming",
+    "focusGroup": "mechanism",
     "examSlot": "9-1",
     "examPriority": 9,
-    "inScope": false
+    "inScope": true,
+    "reviewSlide": 5,
+    "namingPractice": true,
+    "extension": false
   },
   {
     "id": "N26-O9-02",
@@ -6243,7 +6458,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "9-3",
     "examPriority": 7,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-O9-03",
@@ -6274,6 +6490,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -6305,6 +6522,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -6336,6 +6554,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -6367,6 +6586,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -6397,6 +6617,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6428,6 +6649,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6459,6 +6681,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6490,6 +6713,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6521,6 +6745,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6552,6 +6777,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6583,6 +6809,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6614,6 +6841,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6645,6 +6873,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6676,6 +6905,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6707,6 +6937,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6738,6 +6969,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 1,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -6767,7 +6999,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "6-3",
     "examPriority": 3,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W6-02",
@@ -6795,7 +7028,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "6-3",
     "examPriority": 5,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W6-03",
@@ -6825,6 +7059,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -6854,7 +7089,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "6-3",
     "examPriority": 1,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W6-05",
@@ -6884,6 +7120,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -6915,6 +7152,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -6946,6 +7184,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -6977,6 +7216,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -7006,7 +7246,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "6-3",
     "examPriority": 7,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W6-10",
@@ -7034,7 +7275,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "6-3",
     "examPriority": 9,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W6-11",
@@ -7062,7 +7304,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "6-4",
     "examPriority": 1,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W6-12",
@@ -7092,6 +7335,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 2,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -7124,6 +7368,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -7155,6 +7400,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -7185,6 +7431,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -7216,6 +7463,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -7247,6 +7495,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -7278,6 +7527,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -7310,6 +7560,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -7341,6 +7592,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -7372,6 +7624,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -7403,6 +7656,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -7433,6 +7687,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -7465,6 +7720,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 3,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -7496,6 +7752,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -7527,6 +7784,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -7555,7 +7813,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "8-3",
     "examPriority": 3,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W8-04",
@@ -7586,6 +7845,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -7616,6 +7876,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": true,
     "focusGroup": "naming",
     "extension": false
   },
@@ -7647,6 +7908,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "focusGroup": "stereo",
     "extension": false
   },
@@ -7679,6 +7941,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -7710,6 +7973,7 @@ window.QUESTION_BANK = [
     "examPriority": 9,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -7741,6 +8005,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -7772,6 +8037,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -7803,6 +8069,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -7833,6 +8100,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 4,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -7862,7 +8130,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "9-1",
     "examPriority": 3,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W9-02",
@@ -7888,10 +8157,13 @@ window.QUESTION_BANK = [
     "sourceUrl": "https://www.webassign.net/web/Student/Assignment-Responses/last?dep=40939369#Q9",
     "sourceLabel": "Cengage WebAssign · Current Assignments · SeaFundGOB1 9.LC.001 · 同考点原创变式（原图未转录；结构和条件由本站另给）",
     "syllabus": "midterm2-2026",
-    "focusGroup": "naming",
+    "focusGroup": "mechanism",
     "examSlot": "9-1",
     "examPriority": 1,
-    "inScope": false
+    "inScope": true,
+    "reviewSlide": 5,
+    "namingPractice": true,
+    "extension": false
   },
   {
     "id": "N26-W9-03",
@@ -7919,7 +8191,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "9-1",
     "examPriority": 5,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W9-04",
@@ -7949,6 +8222,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -7978,7 +8252,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "9-3",
     "examPriority": 5,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W9-06",
@@ -8006,7 +8281,8 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "examSlot": "9-3",
     "examPriority": 1,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W9-07",
@@ -8037,6 +8313,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -8067,6 +8344,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": true,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -8098,6 +8376,7 @@ window.QUESTION_BANK = [
     "examPriority": 5,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -8129,6 +8408,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 5,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -8161,6 +8441,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -8190,7 +8471,8 @@ window.QUESTION_BANK = [
     "focusGroup": "carbonyl",
     "examSlot": "10-2",
     "examPriority": 3,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W10-03",
@@ -8219,7 +8501,8 @@ window.QUESTION_BANK = [
     "focusGroup": "carbonyl",
     "examSlot": "10-2",
     "examPriority": 5,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W10-04",
@@ -8250,6 +8533,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -8281,6 +8565,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -8310,7 +8595,8 @@ window.QUESTION_BANK = [
     "focusGroup": "carbonyl",
     "examSlot": "10-3",
     "examPriority": 5,
-    "inScope": false
+    "inScope": false,
+    "namingPractice": false
   },
   {
     "id": "N26-W10-07",
@@ -8341,6 +8627,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": true,
     "extension": false
   },
   {
@@ -8372,6 +8659,7 @@ window.QUESTION_BANK = [
     "examPriority": 7,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -8403,6 +8691,7 @@ window.QUESTION_BANK = [
     "examPriority": 3,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -8434,6 +8723,7 @@ window.QUESTION_BANK = [
     "examPriority": 1,
     "inScope": true,
     "reviewSlide": 6,
+    "namingPractice": false,
     "extension": false
   },
   {
@@ -8463,6 +8753,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -8493,6 +8784,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -8523,6 +8815,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "vsepr",
     "extension": false
   },
@@ -8553,6 +8846,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -8583,6 +8877,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -8613,6 +8908,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -8643,6 +8939,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -8673,6 +8970,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -8703,6 +9001,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -8733,6 +9032,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -8763,6 +9063,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -8793,6 +9094,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -8823,6 +9125,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "gases",
     "extension": false
   },
@@ -8853,6 +9156,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -8883,6 +9187,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -8913,6 +9218,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -8943,6 +9249,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -8973,6 +9280,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -9003,6 +9311,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -9033,6 +9342,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -9063,6 +9373,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -9093,6 +9404,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -9123,6 +9435,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "buffer",
     "extension": false
   },
@@ -9165,6 +9478,7 @@ window.QUESTION_BANK = [
         "label": "R/S规则"
       }
     ],
+    "namingPractice": false,
     "focusGroup": "stereo",
     "extension": false
   },
@@ -9195,6 +9509,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "stereo",
     "extension": false
   },
@@ -9225,6 +9540,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "stereo",
     "extension": false
   },
@@ -9255,6 +9571,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "naming",
     "extension": false
   },
@@ -9285,6 +9602,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "naming",
     "extension": false
   },
@@ -9315,6 +9633,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9345,6 +9664,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9382,6 +9702,7 @@ window.QUESTION_BANK = [
         "label": "催化氢化"
       }
     ],
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9412,6 +9733,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": true,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9442,6 +9764,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": true,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9472,6 +9795,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9502,6 +9826,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9532,6 +9857,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9562,6 +9888,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9592,6 +9919,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9622,6 +9950,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9652,6 +9981,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9682,6 +10012,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9712,6 +10043,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "mechanism",
     "extension": false
   },
@@ -9742,6 +10074,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "carbonyl",
     "extension": false
   },
@@ -9772,6 +10105,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "carbonyl",
     "extension": false
   },
@@ -9802,6 +10136,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "condensation",
     "extension": false
   },
@@ -9832,6 +10167,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "condensation",
     "extension": false
   },
@@ -9862,6 +10198,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "condensation",
     "extension": false
   },
@@ -9892,6 +10229,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "condensation",
     "extension": false
   },
@@ -9922,6 +10260,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "carbonyl",
     "extension": false
   },
@@ -9952,6 +10291,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "carbonyl",
     "extension": false
   },
@@ -9982,6 +10322,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "carbonyl",
     "extension": false
   },
@@ -10012,6 +10353,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "condensation",
     "extension": false
   },
@@ -10042,6 +10384,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "condensation",
     "extension": false
   },
@@ -10072,6 +10415,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "condensation",
     "extension": false
   },
@@ -10102,6 +10446,7 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "condensation",
     "extension": false
   },
@@ -10132,13 +10477,14 @@ window.QUESTION_BANK = [
     "syllabus": "midterm2-2026",
     "inScope": true,
     "examPriority": -10,
+    "namingPractice": false,
     "focusGroup": "condensation",
     "extension": false
   }
 ];
 window.MOCK_PAPERS = {
   "syllabus": "midterm2-2026",
-  "scopeRevision": "review-20261208-v1",
+  "scopeRevision": "review-20261208-naming-v1",
   "scopeSource": "midterm II review.pptx",
   "examDate": "2026-12-09T09:30:00+08:00",
   "examMinutes": 60,
@@ -10161,7 +10507,7 @@ window.MOCK_PAPERS = {
       "N26-C7-07",
       "R26-7-05",
       "R26-7-08",
-      "N26-C8-01",
+      "N26-O8-01",
       "N26-S11-04",
       "R26-8-01",
       "R26-8-04",
@@ -10193,7 +10539,7 @@ window.MOCK_PAPERS = {
       "N26-W7-05",
       "R26-7-06",
       "R26-7-09",
-      "N26-C8-07",
+      "N26-W8-11",
       "N26-S11-10",
       "R26-8-02",
       "R26-8-05",
@@ -10225,7 +10571,7 @@ window.MOCK_PAPERS = {
       "N26-C7-08",
       "R26-7-07",
       "R26-7-10",
-      "N26-C8-13",
+      "N26-W8-07",
       "N26-W8-04",
       "R26-8-03",
       "N26-W8-09",
@@ -10514,20 +10860,15 @@ window.MOCK_PAPERS = {
       "label": "烃命名与结构表达",
       "reviewSlide": 4,
       "candidates": [
-        "N26-C8-01",
-        "N26-C8-07",
-        "N26-C8-13",
-        "N26-W8-07",
-        "N26-W8-10",
-        "N26-C8-02",
-        "N26-C8-14",
-        "N26-W8-01",
-        "N26-W8-05",
+        "N26-O8-01",
         "N26-W8-11",
+        "N26-W8-07",
+        "N26-C8-13",
+        "N26-W8-10",
+        "N26-W8-05",
         "N26-C8-05",
         "N26-W8-08",
-        "N26-C8-06",
-        "N26-O8-01"
+        "N26-C8-06"
       ]
     },
     {
@@ -10611,7 +10952,7 @@ window.MOCK_PAPERS = {
       "ch": 9,
       "group": 1,
       "key": "9-1",
-      "label": "亲核试剂的名称与识别",
+      "label": "试剂与有机官能团命名",
       "reviewSlide": 5,
       "candidates": [
         "R26-9-01",
@@ -10620,12 +10961,15 @@ window.MOCK_PAPERS = {
         "N26-C9-19",
         "N26-S12-01",
         "N26-S12-02",
+        "N26-W9-02",
         "N26-W9-08",
         "N26-S12-03",
         "N26-W9-07",
+        "N26-C9-03",
         "N26-C9-21",
         "N26-W9-09",
         "N26-C9-22",
+        "N26-O9-01",
         "N26-S12-10"
       ]
     },
