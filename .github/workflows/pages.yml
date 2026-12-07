@@ -23,6 +23,7 @@ jobs:
           mkdir -p docs
           unzip -o static-part-1.zip -d docs
           unzip -o static-part-2.zip -d docs
+          cp -R web/. docs/
           node snapshot.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4

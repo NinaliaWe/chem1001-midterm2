@@ -1,91 +1,77 @@
 {
-  "sourceCommit": "81b73f7c5aa644a56444f429167b3cc6ec21d2b5",
+  "revision": "review-20261208-v1",
   "files": [
     {
-      "path": "index.html",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/index.html",
-      "sha256": "20018ab1ed0a7bc330e6ed94fc5504bd8596e7c90b2af804155ffaafac0e8350",
-      "inline": "<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n  <meta name=\"theme-color\" content=\"#163d32\"><meta name=\"description\" content=\"CHEM1001 第5–10章及补充材料私人复习实验室：计时模拟、重点练习、作业题、错题复习与逐题解析。\">\n  <title>Chemistry Studio · 化学复习实验室</title>\n  <link rel=\"icon\" href=\"icon.svg\" type=\"image/svg+xml\"><link rel=\"stylesheet\" href=\"styles.css?v=20261127-guest-v1\">\n  <script src=\"bank.js?v=20261127-guest-v1\" defer></script><script src=\"app.js?v=20261127-guest-v1\" defer></script>\n</head>\n<body>\n  <a class=\"skip\" href=\"#main\">跳至主要内容</a>\n  <div id=\"app\"></div><div id=\"toast\" role=\"status\" aria-live=\"polite\"></div>\n  <dialog id=\"modal\"></dialog>\n  <input id=\"import-file\" type=\"file\" accept=\"application/json,.json\" hidden>\n  <noscript>请启用 JavaScript 以使用答题、计时和本地存档功能。</noscript>\n</body>\n</html>\n"
-    },
-    {
       "path": "app.js",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/app.js",
-      "sha256": "216f5c4b14b9945ddc550be949bc6957ba28cefdae2e33a17dfa431c22b9ec26"
-    },
-    {
-      "path": "bank.js",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/bank.js",
-      "sha256": "212b4baa6e9f7dac7ae90fbf881baed7d48b406c9e58f39592276fc24b985049"
-    },
-    {
-      "path": "styles.css",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/styles.css",
-      "sha256": "fc37615cd9d6bc48eea25f8bea18fb0f0f1d5183e01ae49d42541f54fb901438"
-    },
-    {
-      "path": "icon.svg",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/icon.svg",
-      "sha256": "e64896834ad6a27f8ed9f828cbe281d06479eba7d9896c4e7b6e6ed7ea9571f8"
+      "sha256": "7bfbfc2b31048a2be6b4642609b873d721bcc4446a749f18fb19f4dd3107d27f"
     },
     {
       "path": "assets/Ch05.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/Ch05.pdf",
       "sha256": "5a505191806398fd88e71d3ecf4fd4f9dc96a7e0290fed2c5cee4b2ed09a17e4"
     },
     {
       "path": "assets/Ch06.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/Ch06.pdf",
       "sha256": "75afe4488bc2f9c5328e88b1779088c188f8345178b7f5c3db2be5878e60a056"
     },
     {
       "path": "assets/Ch07.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/Ch07.pdf",
       "sha256": "8c04b202a39e8beb315654f82bdc03ab1da45eeb5bed80d5f17e82369038f6ba"
     },
     {
       "path": "assets/Ch08.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/Ch08.pdf",
       "sha256": "4dba49ab924a8d4952e9ad2fbbb4acc3f061c95ab1b073cff322c8e3c147ce41"
     },
     {
       "path": "assets/Ch09.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/Ch09.pdf",
       "sha256": "860b6c431a4180445b17e4996e5a355e0cf00c16207182f398c39db604c8da20"
     },
     {
       "path": "assets/Ch10.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/Ch10.pdf",
       "sha256": "6f76b2cbe0639b46e7ff7290d23e4814a8a373a997ad6890e87b1d5af5cd741c"
     },
     {
       "path": "assets/bioenergetics.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/bioenergetics.pdf",
       "sha256": "bd78b4480fdc774ed3b0e8842e755ef926909f2021609283c1646ae6e8e9ec19"
     },
     {
       "path": "assets/carbon.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/carbon.pdf",
       "sha256": "b7e88619746d45f8955195f21b0dec3aab578169650e27fed9c966c535822165"
     },
     {
       "path": "assets/databook.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/databook.pdf",
       "sha256": "30c1f9ed8981eeb8f4477808b5488fd1fe3915764765d1b91d0b64e276ecacfc"
     },
     {
       "path": "assets/handbook.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/handbook.pdf",
       "sha256": "d33ebbfce3608c9447f0d8fe50e164e406532aab41231bc39653a61f28dbb41c"
     },
     {
       "path": "assets/mechanisms.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/mechanisms.pdf",
       "sha256": "042d5ad19ef0990648f87c45e342f03d03c9102a868fc5e80b2ba476b707181b"
     },
     {
       "path": "assets/syllabus.pdf",
-      "url": "https://chem1001-study-lab-1029.yaningd885.chatgpt.site/assets/syllabus.pdf",
       "sha256": "e3fe880b02eea1192f0719f696519b54ae637eb94438413b66859d07d73d69a3"
+    },
+    {
+      "path": "bank.js",
+      "sha256": "03e2bfda1d8cd93c1c29cb52343c02de861591d46c3d6dfa1f38a2564b011e91"
+    },
+    {
+      "path": "icon.svg",
+      "sha256": "e64896834ad6a27f8ed9f828cbe281d06479eba7d9896c4e7b6e6ed7ea9571f8"
+    },
+    {
+      "path": "index.html",
+      "sha256": "6b98c2dbd2c8ac865ce23eacbbbfb8f4006f813e99ee4ca4ff2ad8db9795c58f"
+    },
+    {
+      "path": "scope.html",
+      "sha256": "86c53a9a4c83afc3e1e5fd8e639b3aff5d8ec321744f062a7a24c485a119b4a1"
+    },
+    {
+      "path": "styles.css",
+      "sha256": "fc37615cd9d6bc48eea25f8bea18fb0f0f1d5183e01ae49d42541f54fb901438"
     }
   ]
 }

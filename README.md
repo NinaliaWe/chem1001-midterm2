@@ -1,13 +1,27 @@
 # Chemistry Studio · CHEM1001 Midterm II
 
-Standalone no-login study website: 284 questions, 3 fixed mock exams, random mocks, chapter/topic/source filters, explanations, personal notes and a wrong-answer notebook. Mocks: 30 MCQs / 60 minutes. Confirmed exam: 8 December 2026, 10:15–11:15 Asia/Shanghai. Scope: Chapters5–10 and uploaded carbon/stereochemistry, reaction mechanisms and bioenergetics supplements.
+[打开免登录刷题网站](https://ninaliawe.github.io/chem1001-midterm2/)
 
-All browser code and all12 reference PDFs live under `docs/`. No OpenAI account, API, external font/CDN, backend or login is needed to study. The saved learning progress stays in the current browser; export/import JSON backups to move it between devices. Opening the site on a different host or browser creates a separate local record.
+2026-12-08 更新：以用户提供的六页 midterm II review.pptx 为本次范围。当前练习题269道，其中56道新增；三套固定模拟卷共90题、互不重复，每套30道单选／60分钟。随机卷沿用相同的30个考点组。
 
-Sources:144 lecture-topic originals;68 Cengage-related questions (Past Ch5–8 adaptations and Current Ch9–10 clearly labelled same-topic variants);54 supplementary-reading items;18 official OpenStax exercise adaptations. Each question contains exact source labels, PDF page, problem ID where read, and links. Structure images that could not be reliably read were not represented as exact copies. Use for authorized noncommercial study and retain source credits.
+范围为第5–10章：VSEPR与分子极性、分子间作用力及相变；气体模型、气体定律、真实气体、溶解度及净离子式；碰撞模型、平衡常数、勒夏特列、酸碱、缓冲与滴定；烃命名、异构、R/S、芳香性与加成；亲核试剂、取代与消除；羰基加成、羟醛、酰基取代与Claisen缩合。范围说明页与每题标注保留PPT页码及讲义定位。
 
-OpenStax Chemistry2e: Paul Flowers,Klaus Theopold,Richard Langley,William R.Robinson. Organic Chemistry: John McMurry. Follow the source page license; current pages display CC BY-NC-SA. Lecture PDFs and Cengage materials retain their respective ownership. Original Chinese explanations, strategies and distractors are distinguished from source exercises.
+每套第5、6、8、10章各5题，第7章6题，第9章4题。该配比用于复习覆盖，不是官方考试权重。考试时间沿用用户确认的2026年12月8日10:15–11:15（北京时间）。新增题是按考点独立编写的练习，不能视为教师原题或预测。
 
-`snapshot.mjs` verifies SHA-256 values in `snapshot-manifest.json`. The complete static files are stored in the two `static-part-*.zip` archives in this repository. The workflow extracts them locally, then verifies the source checksums. It uses read-only repository access and never commits or pushes. Publishing needs no connection to the original host. To update, edit the committed static source and its manifest together. GitHub Pages deploys the `docs/` artifact with official Pages Actions.
+71道不在本次提纲内的旧题退出当前练习与新模拟卷，但其题目定义仍保留以支持历史报告、笔记、错题和备份。原题ID与选项顺序保持不变。新题选项按题号固定随机种子排列。
 
-This project is a static study aid and does not claim to be an official exam paper. Network reachability from individual Mainland China/WeChat connections needs device-level testing.
+不需要ChatGPT、GitHub账号、后端、外部字体/CDN或API。记录保存在当前浏览器，可通过资料页导出／导入JSON备份。更换网址、浏览器或设备不会自动迁移记录。
+
+## 文件与发布
+
+原始两份static-part-*.zip提供课程PDF和初始静态文件。工作流解压后，以版本控制中的web/覆盖页面、程序、题库、范围说明，再按snapshot-manifest.json对全部18个发布文件逐一校验SHA-256。review-scope.json记录范围的中文概括、考点组及候选题号，不包含原始PPT或逐字转录。
+
+更新请修改web/内对应文件，并同步更新校验清单；无需重新上传未改动的PDF。工作流仅使用仓库只读权限构建，通过GitHub Pages官方Actions发布，不会提交或推送内容。
+
+## 来源
+
+范围内保留课程讲义考点原创题、Cengage Past第5–8章／Current第9–10章相关改编、碳与反应机理补充材料题，以及OpenStax公开习题改编。新增题按本次复习PPT考点独立编写。每题保留具体来源、页码、已读取的作业题号或公开链接；无法可靠转录的原作业结构图片仅用明确标注的文字考点变式替代。题库不包含个人成绩或提交记录。
+
+OpenStax Chemistry 2e：Paul Flowers、Klaus Theopold、Richard Langley、William R. Robinson；Organic Chemistry：John McMurry。保留原页面署名与授权信息。课程讲义与Cengage材料归各自权利人所有，供获授权的非商业学习使用。
+
+内地不同网络、设备及微信内置浏览器的可达性需实际测试。
