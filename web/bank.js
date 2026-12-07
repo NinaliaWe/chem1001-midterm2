@@ -10140,7 +10140,7 @@ window.MOCK_PAPERS = {
   "syllabus": "midterm2-2026",
   "scopeRevision": "review-20261208-v1",
   "scopeSource": "midterm II review.pptx",
-  "examDate": "2026-12-08T10:15:00+08:00",
+  "examDate": "2026-12-09T09:30:00+08:00",
   "examMinutes": 60,
   "examQuestions": 30,
   "sets": [

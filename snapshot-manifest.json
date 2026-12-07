@@ -3,7 +3,7 @@
   "files": [
     {
       "path": "app.js",
-      "sha256": "534887558d6bbb4c34ab2c26ee3977cd665e69a155f9b7acb9d1ce23bcdab50b"
+      "sha256": "06a9d3901616f292c1c91bf68b43b5e8ee1f1e67186928b6c73d3f9d6122234b"
     },
     {
       "path": "assets/Ch05.pdf",
@@ -55,7 +55,7 @@
     },
     {
       "path": "bank.js",
-      "sha256": "03e2bfda1d8cd93c1c29cb52343c02de861591d46c3d6dfa1f38a2564b011e91"
+      "sha256": "e10b35d7ccb38ea3200081ab1f97d960cdc342c2a8438c7ef6147e3d7bfc135e"
     },
     {
       "path": "icon.svg",
@@ -63,11 +63,11 @@
     },
     {
       "path": "index.html",
-      "sha256": "e7bb0ca1738a6d8d653f3a338ea2dea1c77c476a8f8af0033d3353384af4e669"
+      "sha256": "9f9bfc28fb20a33a5d2e0852f6cbb86d31e81b3d975d002be424dda795ba834e"
     },
     {
       "path": "scope.html",
-      "sha256": "86c53a9a4c83afc3e1e5fd8e639b3aff5d8ec321744f062a7a24c485a119b4a1"
+      "sha256": "2a0a54ae5cf46dcf2119fe85486cc30ba5f8b0aa7cbd19aadac2108f3ed494a1"
     },
     {
       "path": "styles.css",
