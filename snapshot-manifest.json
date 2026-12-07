@@ -3,7 +3,7 @@
   "files": [
     {
       "path": "app.js",
-      "sha256": "7bfbfc2b31048a2be6b4642609b873d721bcc4446a749f18fb19f4dd3107d27f"
+      "sha256": "534887558d6bbb4c34ab2c26ee3977cd665e69a155f9b7acb9d1ce23bcdab50b"
     },
     {
       "path": "assets/Ch05.pdf",
@@ -63,7 +63,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "6b98c2dbd2c8ac865ce23eacbbbfb8f4006f813e99ee4ca4ff2ad8db9795c58f"
+      "sha256": "e7bb0ca1738a6d8d653f3a338ea2dea1c77c476a8f8af0033d3353384af4e669"
     },
     {
       "path": "scope.html",
