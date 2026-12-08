@@ -3,7 +3,7 @@
   "files": [
     {
       "path": "app.js",
-      "sha256": "999e8ac90053868248e072749a2ff44e8ceb9dc4be48d0680b21bc355f1bd766"
+      "sha256": "129ac992413cac780d49319d7aa0336eed24842481fd02c08316166fcefefa5e"
     },
     {
       "path": "assets/Ch05.pdf",
@@ -63,7 +63,19 @@
     },
     {
       "path": "index.html",
-      "sha256": "50dc677e33d94776615cf455927439cea6ed088cf87035c5c7c68ee420e57609"
+      "sha256": "7e17da4cbf2445405813e43022eb2a4f97f27b07df7dac9a224dbaaef1800703"
+    },
+    {
+      "path": "naming-guide.css",
+      "sha256": "100b93d95131f077752a82eca96a29d2b75a042938fe7b826b2b043ce96986d6"
+    },
+    {
+      "path": "naming-guide.html",
+      "sha256": "4c8a0c65e80699fbbb0c69ed2b3d000feb8290e0f7dbd0104f3c35727a8f9662"
+    },
+    {
+      "path": "naming-guide.js",
+      "sha256": "d743272df2f745c42d0eff10f754f82e6eb3f32f68eb4d1c8823bbbea12d9a2e"
     },
     {
       "path": "scope.html",

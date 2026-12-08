@@ -14,7 +14,7 @@
 
 ## 文件与发布
 
-原始两份static-part-*.zip提供课程PDF和初始静态文件。工作流解压后，以版本控制中的web/覆盖页面、程序、题库、范围说明，再按snapshot-manifest.json对全部18个发布文件逐一校验SHA-256。review-scope.json记录范围的中文概括、考点组及候选题号，不包含原始PPT或逐字转录。
+原始两份static-part-*.zip提供课程PDF和初始静态文件。工作流解压后，以版本控制中的web/覆盖页面、程序、题库、范围说明，再按snapshot-manifest.json对全部21个发布文件逐一校验SHA-256。review-scope.json记录范围的中文概括、考点组及候选题号，不包含原始PPT或逐字转录。
 
 更新请修改web/内对应文件，并同步更新校验清单；无需重新上传未改动的PDF。工作流仅使用仓库只读权限构建，通过GitHub Pages官方Actions发布，不会提交或推送内容。
 
@@ -25,3 +25,7 @@
 OpenStax Chemistry 2e：Paul Flowers、Klaus Theopold、Richard Langley、William R. Robinson；Organic Chemistry：John McMurry。保留原页面署名与授权信息。课程讲义与Cengage材料归各自权利人所有，供获授权的非商业学习使用。
 
 内地不同网络、设备及微信内置浏览器的可达性需实际测试。
+
+## 英文命名学习指南
+
+新增naming-guide.html：结合已读取的Cengage命名任务类型、课程范围与IUPAC/OpenStax规则，按词根、词尾、主链编号、common/systematic、酯与酰胺、立体描述和亲核试剂分步教学。20道英文输入／结构选择自测在浏览器独立保存，原23题命名专项及272题正式题库保持不变。公开页面仅有题型编号、重新编写的教学解释和明确结构的例题，不包含原作业图片、账号或成绩。
